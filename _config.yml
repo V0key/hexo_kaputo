@@ -3,13 +3,12 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Hexo
-subtitle: ''
-description: ''
-keywords:
-author: John Doe
-language: en
-timezone: ''
+title: kaputo
+description: 'Kaputo 的个人博客，分享技术文章、生活感悟和有趣的事物'
+keywords: '博客，技术，生活，Kaputo，Hexo，前端，编程'
+author: Kaputo
+language: zh-CN
+timezone: 'Asia/Shanghai'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
@@ -97,6 +96,12 @@ ignore:
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
 theme: butterfly
+
+# Inject custom CSS
+inject:
+  head:
+    - <link rel="stylesheet" href="/css_custom/glassmorphism.css">
+    - <link rel="stylesheet" href="/css_custom/custom.css">
 
 # Deployment
 ## Docs: https://hexo.io/docs/one-command-deployment
